@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Indika Pradeep's portfolio showcasing web development projects, skills, and contact information. 
+    Explore responsive designs and interactive applications.">
+    <title>Portfolio of Indika Pradeep</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        a:focus, button:focus, input:focus, textarea:focus {
+            outline: 2px solid blue; 
+        }
+    </style>
+</head>
+<body>
+    <div class="content">
+    <header role="banner">
+        <h1>Welcome to Indika Pradeep's Portfolio</h1>
+        <div class="hamburger" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+        </div>
+
+        <nav role="navigation">
+            <ul class="nav-links" id="navLinks">
+            <li ><a href="#about" tabindex="0" role="link">About Me</a></li>
+            <li><a href="#projects" tabindex="0" role="link">Projects</a></li>
+            <li><a href="#skills" tabindex="0" role="link">Skills</a></li>
+            <li><a href="#contact" tabindex="0" role="link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="about" class= "aboutme">
+        <h2>About Me</h2>
+        <p>Hello! I'm Indika Pradeep, a web developer with a passion for creating beautiful and functional websites. I specialize in front-end development 
+            and have experience with HTML, CSS, and JavaScript.</p>
+    </section>
+
+    <section id="projects" class="project">
+        <h2>Projects Details</h2>
+        <div class="filter-options">
+            <label for="filter">Filter Projects:</label>
+            <select id="filter" onchange="filterProjects()">
+                <option value="all">All</option>
+                <option value="web">Web Development</option>
+                <option value="gallery">Photo Gallery</option>
+                <option value="task">Task Management</option>
+                <option value="weather">Weather</option>
+                <option value="ecommerce">E-commerce</option>
+            </select>
+        </div>
+        <div class="projects-grid">
+        <article class="project-card web">
+            <h3>Responsive Portfolio</h3>
+            <figure>
+                <img class ="project-image" src="https://cdn.pixabay.com/photo/2016/08/17/04/41/template-1599665_1280.png" alt="Screenshot of Responsive Portfolio">
+                <figcaption>Responsive Portfolio mockup</figcaption>
+            </figure>
+            <p>Placeholder description: A responsive portfolio site demonstrating layout, typography, and accessible navigation using modern CSS.</p>
+        </article>
+
+        <article class="project-card gallery">
+            <h3>Photo Gallery</h3>
+            <figure>
+                <img src="https://cdn.pixabay.com/photo/2016/09/21/11/24/carousel-1684591_1280.png" alt="Screenshot of Interactive Photo Gallery">
+                <figcaption>Interactive Photo Gallery preview</figcaption>
+            </figure>
+            <p>Placeholder description: A photo gallery with filters and lightbox interactions built with JavaScript for dynamic user experiences.</p>
+        </article>
+
+        <article class="project-card task">
+            <h3>Task Manager App</h3>
+            <figure>
+                <img src="https://cdn.pixabay.com/photo/2013/07/12/18/36/agenda-153555_1280.png" alt="Screenshot of Task Manager App">
+                <figcaption>Task Manager App interface</figcaption>
+            </figure>
+            <p>Placeholder description: A simple task manager featuring add/edit/delete tasks, local storage persistence, and responsive UI.</p>
+        </article>
+
+        <article class="project-card weather">
+            <h3>Weather Dashboard</h3>
+            <figure>
+                <img src="https://cdn.pixabay.com/photo/2017/01/17/16/46/snow-1987413_1280.png" alt="Screenshot of Weather Dashboard">
+                <figcaption>Weather Dashboard example</figcaption>
+            </figure>
+            <p>Placeholder description: A weather dashboard that consumes a public API to display current conditions and a multi-day forecast.</p>
+        </article>
+
+        <article class="project-card ecommerce">
+            <h3>E-commerce Product</h3>
+            <figure>
+                <img src="https://cdn.pixabay.com/photo/2016/08/17/04/43/template-1599667_1280.png" alt="Screenshot of E-commerce Product Grid">
+                <figcaption>E-commerce product grid layout</figcaption>
+            </figure>
+            <p>Placeholder description: A product grid with filtering, sorting, and a basic cart experience, styled for mobile-first layouts.</p>
+        </article>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <h2>Skills</h2>
+        <ul>
+            <li class="skill">HTML5 & CSS3</li>
+            <li class="skill">JavaScript (ES6+)</li>
+            <li class="skill">Responsive Web Design</li>
+            <li class="skill">Version Control (Git)</li>
+            <li class="skill">Basic SEO Principles</li>
+        </ul>
+    </section>
+    
+    <section id="contact"  class="contact">
+        <h2>Contact Me</h2>
+        <form action="#" method="post" aria-labelledby="contact-form" class ="contact-form" id="submissionForm">
+            <label for="name">Name</label>
+            <input type="text" id="name" >
+
+            <label for="email">Email</label>
+            <input type="email" id="email" >
+
+            <label for="remarks">Remarks</label>
+            <textarea id="remarks" rows="4" ></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <footer role="contentinfo">
+        <p>&copy; 2025 Indika Pradeep. All rights reserved.</p>
+        <p>Connect with me on <a href="https://www.linkedin.com/in/indika-pradeep" target="_blank" rel="noopener noreferrer">LinkedIn</a> and <a href="https://github.com/indikapradeep" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
+    </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
